@@ -627,4 +627,4 @@ Because of this, I went to seach for a cheaper esp32 s3 and thankfully I found s
 
 This currently is $4.00, but because I was a  new buyer, this only cost $2.49 which is extraordinarily cheap.
 
-I went to purchase this imnediately
+I went to purchase this imnediately, I also want to buy the PCB.
